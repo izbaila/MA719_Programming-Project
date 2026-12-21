@@ -5,13 +5,14 @@ This repository contains the project work for the Programming for Data Scientist
 
 
 ## 1. What the Project Is
-This project uses Python to look at the Palmer Penguins dataset. It looks at the difference in body mass between male and female penguins and looks at the variation in body mass across the different penguin species using pandas and data visualisation.
+This project uses Python to look at the Palmer Penguins dataset. It looks at the difference in body mass between male and female penguins and looks at the variation in body mass across the different penguin species using pandas.
 
 ## 2. Project Files
+The project contains five files
 
 | File | Description |
 |---|---|
-| Assignment.py | Two Python functions for analysing penguin body mass and producing bar plots. |
+| Assignment.py | Two Python functions for analysing penguin body mass among male and female and analysing the variation in weight of penguins of different species. |
 | Assignment.ipynb | Jupyter Notebook with the project work, analysis and execution of the functions. |
 | penguins.csv | Dataset of penguin measurements and data. |
 | test_Assignment.py | Three pytest tests for the functions (including the edge case where male and female body masses are equal). |
@@ -27,4 +28,4 @@ Male penguins have an average body mass some 17.81% higher than females. Gentoo 
 
 ## 5. Testing
 
-The project uses pytest to test the two functions. There are three tests in total, one for the expected result of the dataset and one for the edge case where the male and female penguins have the same body mass.
+The project uses pytest to test the two functions. There are total three tests, one for the expected result of the dataset and one for the edge case where the male and female penguins have the same body mass.
